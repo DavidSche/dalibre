@@ -35,7 +35,7 @@
       "dalibre": ">=0.4.0",
       "category": "metadata",
       "calibre": "Apple Books covers",
-      "downloads": 3049,
+      "downloads": 3055,
       "repo": "djyde/dalibre",
       "package": "https://raw.githubusercontent.com/djyde/dalibre/refs/heads/marketplace/packages/org.randynamic.dalibre.apple-books-1.0.0.dalibre-plugin",
       "capabilities": {
@@ -65,7 +65,7 @@
       "dalibre": ">=0.4.0",
       "category": "language",
       "calibre": "Chinese Text Conversion",
-      "downloads": 3806,
+      "downloads": 3807,
       "repo": "djyde/dalibre",
       "package": "https://raw.githubusercontent.com/djyde/dalibre/refs/heads/marketplace/packages/org.randynamic.dalibre.chinese-convert-1.0.0.dalibre-plugin",
       "capabilities": {
@@ -102,7 +102,7 @@
       "dalibre": ">=0.4.0",
       "category": "library",
       "calibre": "Clean Metadata",
-      "downloads": 3595,
+      "downloads": 3598,
       "repo": "djyde/dalibre",
       "package": "https://raw.githubusercontent.com/djyde/dalibre/refs/heads/marketplace/packages/org.randynamic.dalibre.clean-metadata-1.0.0.dalibre-plugin",
       "capabilities": {
@@ -141,7 +141,7 @@
       "dalibre": ">=0.4.0",
       "category": "library",
       "calibre": "Count Pages",
-      "downloads": 8659,
+      "downloads": 8660,
       "repo": "djyde/dalibre",
       "package": "https://raw.githubusercontent.com/djyde/dalibre/refs/heads/marketplace/packages/org.randynamic.dalibre.count-pages-1.0.0.dalibre-plugin",
       "capabilities": {
@@ -182,7 +182,7 @@
       "dalibre": ">=0.4.0",
       "category": "epub",
       "calibre": "EpubMerge",
-      "downloads": 9500,
+      "downloads": 9502,
       "repo": "djyde/dalibre",
       "package": "https://raw.githubusercontent.com/djyde/dalibre/refs/heads/marketplace/packages/org.randynamic.dalibre.epub-merge-1.0.0.dalibre-plugin",
       "capabilities": {
@@ -220,7 +220,7 @@
       "dalibre": ">=0.4.0",
       "category": "epub",
       "calibre": "EpubSplit",
-      "downloads": 8902,
+      "downloads": 8904,
       "repo": "djyde/dalibre",
       "package": "https://raw.githubusercontent.com/djyde/dalibre/refs/heads/marketplace/packages/org.randynamic.dalibre.epub-split-1.0.0.dalibre-plugin",
       "capabilities": {
@@ -259,7 +259,7 @@
       "dalibre": ">=0.4.0",
       "category": "metadata",
       "calibre": "Extract ISBN",
-      "downloads": 4178,
+      "downloads": 4183,
       "repo": "djyde/dalibre",
       "package": "https://raw.githubusercontent.com/djyde/dalibre/refs/heads/marketplace/packages/org.randynamic.dalibre.extract-isbn-1.0.0.dalibre-plugin",
       "capabilities": {
@@ -300,7 +300,7 @@
       "dalibre": ">=0.4.0",
       "category": "library",
       "calibre": "Find Duplicates",
-      "downloads": 11974,
+      "downloads": 11983,
       "repo": "djyde/dalibre",
       "package": "https://raw.githubusercontent.com/djyde/dalibre/refs/heads/marketplace/packages/org.randynamic.dalibre.find-duplicates-1.0.0.dalibre-plugin",
       "capabilities": {
@@ -352,7 +352,7 @@
       "dalibre": ">=0.4.0",
       "category": "epub",
       "calibre": "KoboTouchExtended",
-      "downloads": 8367,
+      "downloads": 8369,
       "repo": "djyde/dalibre",
       "package": "https://raw.githubusercontent.com/djyde/dalibre/refs/heads/marketplace/packages/org.randynamic.dalibre.kepub-1.0.0.dalibre-plugin",
       "capabilities": {
@@ -389,7 +389,7 @@
       "dalibre": ">=0.4.0",
       "category": "library",
       "calibre": "Manage Series",
-      "downloads": 3087,
+      "downloads": 3088,
       "repo": "djyde/dalibre",
       "package": "https://raw.githubusercontent.com/djyde/dalibre/refs/heads/marketplace/packages/org.randynamic.dalibre.manage-series-1.0.0.dalibre-plugin",
       "capabilities": {
@@ -431,7 +431,7 @@
       "dalibre": ">=0.4.0",
       "category": "epub",
       "calibre": "Modify ePub",
-      "downloads": 5932,
+      "downloads": 5933,
       "repo": "djyde/dalibre",
       "package": "https://raw.githubusercontent.com/djyde/dalibre/refs/heads/marketplace/packages/org.randynamic.dalibre.modify-epub-1.0.0.dalibre-plugin",
       "capabilities": {
@@ -469,7 +469,7 @@
       "dalibre": ">=0.4.0",
       "category": "library",
       "calibre": "Quality Check",
-      "downloads": 7448,
+      "downloads": 7454,
       "repo": "djyde/dalibre",
       "package": "https://raw.githubusercontent.com/djyde/dalibre/refs/heads/marketplace/packages/org.randynamic.dalibre.quality-check-1.0.0.dalibre-plugin",
       "capabilities": {
@@ -499,7 +499,7 @@
       "dalibre": ">=0.4.0",
       "category": "library",
       "calibre": "Search The Internet",
-      "downloads": 3667,
+      "downloads": 3669,
       "repo": "djyde/dalibre",
       "package": "https://raw.githubusercontent.com/djyde/dalibre/refs/heads/marketplace/packages/org.randynamic.dalibre.search-internet-1.0.0.dalibre-plugin",
       "capabilities": {
